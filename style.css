@@ -1,0 +1,117 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    
+}
+
+body {
+    background: linear-gradient(to right, rgba(0, 0, 0, 0.87), rgb(3, 3, 88));
+    height: 100vh;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+   
+}
+
+section {
+    background: linear-gradient(to right, rgb(0, 123, 255), rgb(13, 0, 0));
+    height: 450px;
+    width: 340px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 20px;
+    border-color: 0 0 0 2px rgb(255, 0, 0);
+    box-shadow: 0 0 0 2px rgb(0, 94, 255);
+    border-left: 20px solid rgb(255, 0, 0);
+    border-right: 20px solid rgb(32, 35, 181);
+}
+
+section form {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 30px;
+
+}
+
+section form input {
+    border-radius: 10px;
+    height: 30px;
+    width: 200px;
+    outline: none;
+    border: none;
+
+
+}
+
+section form [type="submit"] {
+    width: 80px;
+    color: aliceblue;
+    height: 40px;
+    background: linear-gradient(to right, black, rgb(0, 183, 255));
+}
+
+/* section form input:hover {
+    background-color: rgb(176, 207, 242);
+     border-color: blueviolet; 
+     box-shadow: 0 0 0 2px hwb(252 0% 0%); 
+} */
+
+input::placeholder {
+    color: rgb(0, 0, 0);
+}
+
+.logo {
+    color: rgb(247, 38, 15);
+
+    font-size: 70PX;
+    border-radius: 10px;
+    position: absolute;
+    top: 151px;
+    width: 70px;
+    height: 80px;
+    background-color: blue;
+    box-shadow: 0 0 30px rgb(2, 27, 84);
+}
+
+
+section form .sine {
+    font-size: 30px;
+    position: absolute;
+    bottom: 190px;
+    display: flex;
+    gap: 40px;
+
+}
+
+section form .sine :nth-child(1) {
+    background-color: rgb(255, 255, 255);
+    color: rgb(15, 0, 230);
+    border-radius: 6px;
+}
+
+section form .sine :nth-child(2) {
+    background: linear-gradient(to right, rgb(255, 0, 221), red);
+    border-radius: 6px;
+    color: aliceblue;
+}
+
+section form .sine :nth-child(3) {
+    background-color: rgb(255, 255, 255);
+    border-radius: 6px;
+    color: blue;
+}
+
+section form input:focus {
+
+     box-shadow: 0 0 30px rgb(43, 0, 255); 
+}
+a{
+    color: aliceblue;
+    text-decoration: none;
+    font-size: 20px;
+}
